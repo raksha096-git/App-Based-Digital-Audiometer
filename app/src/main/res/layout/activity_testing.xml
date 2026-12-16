@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvHeaderStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="Ear: Right Ear | Level: 40 dB HL"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/tvTestingFreq"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:text="Testing frequency: 1000 Hz"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvNoiseStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:text="Ambient Noise: Checking..."
+        android:textSize="15sp" />
+
+    <Button
+        android:id="@+id/btnNoiseCheck"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="14dp"
+        android:backgroundTint="#2563EB"
+        android:text="RUN NOISE GATING CHECK"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnPlayTone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="14dp"
+        android:backgroundTint="#2563EB"
+        android:text="PLAY PURE TONE"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnHeardTone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#16A34A"
+        android:text="I HEARD THE TONE!"
+        android:textColor="#FFFFFF" />
+</LinearLayout>
